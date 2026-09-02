@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WinCalculator.csproj" Id="87bacae9-2c67-403d-a34c-8c3e25a10944" />
+</Solution>
